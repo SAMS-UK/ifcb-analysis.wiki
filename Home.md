@@ -1,5 +1,22 @@
 # Manual annotation documentation
-These are internal notes to run the IFCB analysis manual annotation step by step. Tested with Matlab 2020a
+These are internal notes to run the IFCB analysis manual annotation step by step. 
+Tested with: 
+
+* MATLAB                                                Version 9.8         (R2020a) 
+
+* Simulink                                              Version 10.1        (R2020a) 
+
+* Curve Fitting Toolbox                                 Version 3.5.11      (R2020a) 
+
+* DIPUM Toolbox                                         Version 2.0.2                
+
+* Image Processing Toolbox                              Version 11.1        (R2020a) 
+
+* Parallel Computing Toolbox                            Version 7.2         (R2020a) 
+
+* Statistics and Machine Learning Toolbox               Version 11.7        (R2020a) 
+
+* Symbolic Math Toolbox                                 Version 8.5         (R2020a) 
 
 
 ## Initial set up
