@@ -36,3 +36,5 @@ Just follow these steps the first time you are annotating images.
 To load this saved configuration in the future just type:
 
 `startMC('C:\Users\SA04PA\Documents\PROJECTS\IFCB\repos\ifcb-analysis\config\sams.mcconfig.mat')`
+
+Now click on the **Start Manual Classify** button and images will be loaded.
