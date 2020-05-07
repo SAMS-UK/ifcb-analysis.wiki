@@ -41,16 +41,19 @@ Just follow these steps the first time you are annotating images.
 1. In the startMC window, click on **Edit Configuration**.
 
 1. Set paths
-   1. Set **Manual result path**: e.g manual\2014
-   1. Set **Image path** (where roi files are): e.g data\2014\D20141117
+   1. **Manual result path**=`manual\2014`
+   1. **Image path**=`data\2014\D20141117`
    1. Click on **All files in chosen path** or **Browse to select files**. 
-   1. **Selected files **section (green on the right) displays the Manual result files (one output file for each selected file) and Image files (only selected files on the previous step). File paths must be displayed in black if successful.
-   1. In the **Category List** section, click on Load/Edit. Add class labels and click on **Save to file**: e.g 'manualclassify\config\class2use.sample.mat'. Exit after 
-   1. Click on File -> Save configuration: e.g 'manualclassfiy\config\sample.mcconfig.mat'
+   1. **Selected files** section (green on the right) displays the Manual result files (one output file for each selected file) and Image files (only selected files on the previous step). File paths must be displayed in black if successful.
+   1. In the **Category List** section, click on Load/Edit. Add class labels and click on **Save to file**: `manualclassify\config\class2use.sample.mat`
+   1. Click on File -> Save configuration:
+`manualclassfiy\config\sample.mcconfig.mat`
 
 ## Manual annotation 
 
 To load this saved configuration in the future just type:
+
+`cd(ifcb_analysis_path)`
 
 `mcconfig = fullfile(pwd, '.\manualclassfiy\config\sample.mcconfig.mat');`
 
