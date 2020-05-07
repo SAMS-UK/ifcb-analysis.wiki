@@ -45,13 +45,15 @@ Just follow these steps the first time you are annotating images.
    1. Set **Image path** (where roi files are): e.g data\2014\D20141117
    1. Click on **All files in chosen path** or **Browse to select files**. 
    1. **Selected files **section (green on the right) displays the Manual result files (one output file for each selected file) and Image files (only selected files on the previous step). File paths must be displayed in black if successful.
-   1. In the **Category List** section, click on Load/Edit. Add class labels and click on **Save to file**: e.g 'config\class2use.mat.' 
-   1. Click on File -> Save configuration: e.g 'config\mcconfig.mat'
+   1. In the **Category List** section, click on Load/Edit. Add class labels and click on **Save to file**: e.g 'manualclassify\config\class2use.sample.mat'. Exit after 
+   1. Click on File -> Save configuration: e.g 'manualclassfiy\config\sample.mcconfig.mat'
 
 ## Manual annotation 
 
 To load this saved configuration in the future just type:
 
-`startMC('config\mcconfig.mat')`
+`mcconfig = fullfile(pwd, '.\manualclassfiy\config\sample.mcconfig.mat');`
+
+`startMC(mcconfig )`
 
 Now click on the **Start Manual Classify** button and images will be loaded.
