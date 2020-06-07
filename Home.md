@@ -41,7 +41,7 @@ Just follow these steps the first time you are annotating images.
 1. In the startMC window, click on **Edit Configuration**.
 
 1. Set paths
-   1. **Manual result path**=`manual\2014`
+   1. **Manual result path**=`data-annotation\2014`
    1. **Image path**=`data\2014\D20141117`
    1. Click on **All files in chosen path** or **Browse to select files**. 
    1. **Selected files** section (green on the right) displays the Manual result files (one output file for each selected file) and Image files (only selected files on the previous step). File paths must be displayed in black if successful.
